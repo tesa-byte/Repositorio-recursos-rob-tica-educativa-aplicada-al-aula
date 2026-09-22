@@ -1637,6 +1637,816 @@
     "criterioEdad": "orientación editorial del catálogo"
   },
   {
+    "id": "cedec-dale-corriente",
+    "titulo": "Dale corriente",
+    "descripcion": "Situación de aprendizaje sobre energía eléctrica, simulación de circuitos con Tinkercad, programación con Scratch y construcción de una maqueta funcional.",
+    "fuenteId": "cedec",
+    "fuente": "CEDEC",
+    "entidad": "CEDEC-INTEF",
+    "url": "https://descargas.intef.es/cedec/proyectoedia/tecnologia/contenidos/dale-corriente_web/index.html",
+    "paginaColeccion": "https://cedec.intef.es/recursos/",
+    "etapas": [
+      "secundaria"
+    ],
+    "edadMin": 12,
+    "edadMax": 14,
+    "hardware": [
+      "scratch",
+      "otros"
+    ],
+    "idiomas": [
+      "es"
+    ],
+    "tags": [
+      "electricidad",
+      "circuitos",
+      "Tinkercad",
+      "Scratch",
+      "proyecto tecnológico"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0",
+    "revisado": true
+  },
+  {
+    "id": "cedec-operacion-digitalizacion",
+    "titulo": "Operación 1. Digitalización",
+    "descripcion": "REA de Formación Profesional sobre digitalización, tecnologías habilitadoras e Internet de las cosas mediante un reto de divulgación tecnológica.",
+    "fuenteId": "cedec",
+    "fuente": "CEDEC",
+    "entidad": "CEDEC-INTEF",
+    "url": "https://descargas.intef.es/cedec/proyectoedia/FP/digitalizacion/contenidos/operacion_digitalizacion/index.html",
+    "paginaColeccion": "https://cedec.intef.es/recursos/",
+    "etapas": [
+      "fp"
+    ],
+    "edadMin": 16,
+    "edadMax": 21,
+    "hardware": [
+      "otros"
+    ],
+    "idiomas": [
+      "es"
+    ],
+    "tags": [
+      "digitalización",
+      "Internet de las cosas",
+      "IoT",
+      "tecnologías habilitadoras"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0",
+    "revisado": true
+  },
+  {
+    "id": "cedec-operacion-inteligencia-artificial",
+    "titulo": "Operación 4. Inteligencia Artificial",
+    "descripcion": "REA de Formación Profesional para identificar aplicaciones de inteligencia artificial y diseñar soluciones basadas en datos de forma crítica y ética.",
+    "fuenteId": "cedec",
+    "fuente": "CEDEC",
+    "entidad": "CEDEC-INTEF",
+    "url": "https://descargas.intef.es/cedec/proyectoedia/FP/digitalizacion/contenidos/operacion_ia/index.html",
+    "paginaColeccion": "https://cedec.intef.es/recursos/",
+    "etapas": [
+      "fp"
+    ],
+    "edadMin": 16,
+    "edadMax": 21,
+    "hardware": [
+      "otros"
+    ],
+    "idiomas": [
+      "es"
+    ],
+    "tags": [
+      "inteligencia artificial",
+      "datos",
+      "ética digital"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0",
+    "revisado": true
+  },
+  {
+    "id": "cedec-variabilidad-software",
+    "titulo": "Variabilidad software y pensamiento computacional",
+    "descripcion": "REA para trabajar abstracción, modelización de opciones y metaprogramación con Snap! mediante la creación de un laberinto configurable.",
+    "fuenteId": "cedec",
+    "fuente": "CEDEC",
+    "entidad": "CEDEC-INTEF",
+    "url": "https://diversolab.us.es/rea-variabilidad/",
+    "paginaColeccion": "https://cedec.intef.es/un-rea-para-trabajar-una-nueva-dimension-del-pensamiento-computacional-la-variabilidad/",
+    "etapas": [
+      "secundaria",
+      "bachillerato",
+      "fp"
+    ],
+    "edadMin": 12,
+    "edadMax": 21,
+    "hardware": [
+      "otros"
+    ],
+    "idiomas": [
+      "es"
+    ],
+    "tags": [
+      "pensamiento computacional",
+      "programación",
+      "Snap!",
+      "variabilidad software"
+    ],
+    "tipo": "recurso-educativo",
+    "licencia": "CC BY-SA 4.0",
+    "revisado": true
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-smart-city",
+    "titulo": "ODS 11: Programando una smart city",
+    "descripcion": "Proyecto colaborativo para construir una maqueta de ciudad inteligente utilizando micro:bit, Tinkercad, impresión 3D, corte láser, sensores e Internet de las cosas.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-181-ods-11-programando-una-smart-city_186910/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "bachillerato"
+    ],
+    "edadMin": 16,
+    "edadMax": 18,
+    "hardware": [
+      "microbit",
+      "otros"
+    ],
+    "tags": [
+      "micro:bit",
+      "Tinkercad",
+      "impresión 3D",
+      "sensores",
+      "IoT",
+      "ciudad inteligente"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-robots-emociones",
+    "titulo": "¿Robots y emociones?",
+    "descripcion": "Proyecto interdisciplinar de iniciación a la robótica en el que el alumnado construye y programa robots para conocer y expresar mejor sus emociones.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-180-robots-y-emociones_186909/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 6,
+    "edadMax": 12,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "robótica educativa",
+      "educación emocional",
+      "programación",
+      "proyecto interdisciplinar"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-velocidad-maqueen",
+    "titulo": "Explorando el MRU: ¿Cuál es la velocidad del robot Maqueen?",
+    "descripcion": "Situación de aprendizaje para estudiar el movimiento rectilíneo uniforme mediante programación y experimentación con un robot Maqueen.",
+    "url": "https://www.libreria.educacion.gob.es/libro/situaciones-de-aprendizaje-no-3-explorando-el-mru-cual-es-la-velocidad-del-robot-maqueen_186557/",
+    "coleccion": "Situaciones de aprendizaje",
+    "etapas": [
+      "secundaria"
+    ],
+    "edadMin": 12,
+    "edadMax": 16,
+    "hardware": [
+      "microbit",
+      "otros"
+    ],
+    "tags": [
+      "Maqueen",
+      "micro:bit",
+      "movimiento rectilíneo uniforme",
+      "física",
+      "STEAM"
+    ],
+    "tipo": "situacion-aprendizaje"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-ros-and-roll",
+    "titulo": "ROS and Roll",
+    "descripcion": "Introducción a la robótica avanzada mediante Python, ROS, la plataforma de simulación The Construct y el robot virtual TurtleBot 2.",
+    "url": "https://www.libreria.educacion.gob.es/libro/situaciones-de-aprendizaje-no-10-ros-and-roll_186575/",
+    "coleccion": "Situaciones de aprendizaje",
+    "etapas": [
+      "bachillerato"
+    ],
+    "edadMin": 16,
+    "edadMax": 18,
+    "hardware": [
+      "sin-dispositivo",
+      "otros"
+    ],
+    "tags": [
+      "ROS",
+      "Python",
+      "TurtleBot",
+      "simulación",
+      "robótica avanzada"
+    ],
+    "tipo": "situacion-aprendizaje"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-arduino",
+    "titulo": "Arduino: tecnología y creatividad en tus manos",
+    "descripcion": "Material del Observatorio de Tecnología Educativa sobre Arduino, programación, electrónica y creación de proyectos tecnológicos y robots.",
+    "url": "https://www.libreria.educacion.gob.es/libro/observatorio-de-tecnologia-educativa-no-95-arduino-tecnologia-y-creatividad-en-tus-manos_183987/",
+    "coleccion": "Observatorio de Tecnología Educativa",
+    "etapas": [
+      "secundaria",
+      "bachillerato"
+    ],
+    "edadMin": 12,
+    "edadMax": 18,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "Arduino",
+      "electrónica",
+      "programación",
+      "sensores",
+      "robótica"
+    ],
+    "tipo": "guia-docente"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-grupo-rock",
+    "titulo": "El mejor grupo de rock: Robótica y DUA en Primaria",
+    "descripcion": "Experiencia para crear instrumentos musicales con Scratch, Makey Makey y materiales reciclados aplicando los principios del Diseño Universal para el Aprendizaje.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-102-el-mejor-grupo-de-rock-robotica-y-dua-en-primaria_181639/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 11,
+    "edadMax": 12,
+    "hardware": [
+      "scratch",
+      "makeymakey"
+    ],
+    "tags": [
+      "Scratch",
+      "Makey Makey",
+      "música",
+      "electricidad",
+      "DUA"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-mente-manos",
+    "titulo": "De la mente a nuestras manos: Más allá de la programación en Educación Infantil",
+    "descripcion": "Proyecto STEAM de iniciación a la programación y la robótica con robots de suelo, diseño e impresión 3D para alumnado de Infantil.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-37-de-la-mente-a-nuestras-manos-mas-alla-de-la-programacion-en-educacion-infantil_170661/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "infantil"
+    ],
+    "edadMin": 5,
+    "edadMax": 6,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "robot de suelo",
+      "impresión 3D",
+      "programación",
+      "STEAM",
+      "Educación Infantil"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-primer-robot",
+    "titulo": "Diseña tu primer robot",
+    "descripcion": "Proyecto para 5.º de Primaria centrado en el diseño de un robot, la programación de placas microcontroladoras y la resolución de retos.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-149-disena-tu-primer-robot-2024_184618/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 10,
+    "edadMax": 11,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "placas microcontroladoras",
+      "diseño de robots",
+      "programación",
+      "Matemáticas",
+      "Educación Artística"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-mensaje-sostenible",
+    "titulo": "Programa un mensaje sostenible",
+    "descripcion": "Propuesta inclusiva para el tercer ciclo de Primaria que trabaja los Objetivos de Desarrollo Sostenible y la competencia digital mediante Scratch.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-148-programa-un-mensaje-sostenible-2024-compartiendo-ideas-para-un-mundo-mejor_184615/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 10,
+    "edadMax": 12,
+    "hardware": [
+      "scratch",
+      "sin-dispositivo"
+    ],
+    "tags": [
+      "Scratch",
+      "ODS",
+      "sostenibilidad",
+      "inclusión",
+      "competencia digital"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-sentidos-artificiales",
+    "titulo": "Los sentidos artificiales: Una experiencia inspirada en el DUA",
+    "descripcion": "Proyecto para 1.º y 2.º de ESO en el que el alumnado estudia los sensores y diseña un sistema robótico utilizando una placa micro:bit.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-143-los-sentidos-artificiales-una-experiencia-inspirada-en-el-dua_184607/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "secundaria"
+    ],
+    "edadMin": 12,
+    "edadMax": 14,
+    "hardware": [
+      "microbit",
+      "otros"
+    ],
+    "tags": [
+      "micro:bit",
+      "sensores",
+      "sistema robótico",
+      "DUA",
+      "aprendizaje basado en retos"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-storytelling-robots",
+    "titulo": "Storytelling Robots: Creatividad, robótica y aprendizaje-servicio en Inglés",
+    "descripcion": "Experiencia de Primaria que combina robótica, creación audiovisual, lengua inglesa, trabajo colaborativo y aprendizaje-servicio.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-80-storytelling-robots-creatividad-robotica-y-aprendizaje-servicio-en-clase-de-ingles_175158/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 6,
+    "edadMax": 12,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "robótica educativa",
+      "Inglés",
+      "storytelling",
+      "aprendizaje-servicio",
+      "creación audiovisual"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-robotretos",
+    "titulo": "RobotRetos: Aprendiendo Matemáticas a través de la Robótica",
+    "descripcion": "Buena práctica para 5.º y 6.º de Primaria que utiliza retos de robótica, gamificación y resolución de problemas para aprender Matemáticas.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-52-robotretos-aprendiendo-matematicas-a-traves-de-la-robotica-en-ed-primaria_173506/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 10,
+    "edadMax": 12,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "robótica educativa",
+      "Matemáticas",
+      "gamificación",
+      "retos",
+      "resolución de problemas"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "libreria-educacion",
+    "fuente": "Librería de Educación",
+    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
+    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
+    "idiomas": [
+      "es"
+    ],
+    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
+    "revisado": true,
+    "id": "libreria-educacion-asi-de-facil",
+    "titulo": "Así de fácil: Tutoriales de Robótica, Experimentos Mágicos y Televisión",
+    "descripcion": "Proyecto de Primaria en el que el alumnado crea videotutoriales sobre programación, robótica y experimentos utilizando mBot, MIO y Makey Makey.",
+    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-29-asi-de-facil-tutoriales-de-robotica-experimentos-magicos-y-television_180264/",
+    "coleccion": "Experiencias Educativas Inspiradoras",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 6,
+    "edadMax": 12,
+    "hardware": [
+      "mbot",
+      "makeymakey",
+      "otros"
+    ],
+    "tags": [
+      "mBot",
+      "MIO",
+      "Makey Makey",
+      "videotutoriales",
+      "pensamiento computacional"
+    ],
+    "tipo": "experiencia-educativa"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-robotica-micro-maqueen",
+    "titulo": "Robótica con micro:Maqueen",
+    "descripcion": "Material formativo de robótica educativa con micro:bit y el robot micro:Maqueen. Incluye retos de control remoto, baile, detección de obstáculos, luces y seguimiento de líneas.",
+    "url": "https://formacion.intef.es/aulaenabierto/mod/book/tool/print/index.php?id=5123",
+    "coleccion": "Aula en Abierto",
+    "etapas": [
+      "primaria",
+      "secundaria"
+    ],
+    "edadMin": 8,
+    "edadMax": 16,
+    "hardware": [
+      "microbit",
+      "otros"
+    ],
+    "tags": [
+      "micro:bit",
+      "micro:Maqueen",
+      "MakeCode",
+      "Python",
+      "sensores",
+      "siguelíneas"
+    ],
+    "tipo": "guia-docente",
+    "licencia": "Consultar las condiciones en el recurso oficial"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-aprendiendo-con-robots",
+    "titulo": "Aprendiendo con robots: Cómo funcionan tus sentidos y los de las máquinas",
+    "descripcion": "Situación de aprendizaje que relaciona los sentidos humanos con sensores y sistemas robóticos mediante retos de programación y robótica.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Aprendiendo_con_robots/",
+    "coleccion": "Código Escuela 4.0",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 10,
+    "edadMax": 12,
+    "hardware": [
+      "scratch",
+      "otros"
+    ],
+    "tags": [
+      "robótica",
+      "sensores",
+      "sentidos",
+      "programación por bloques",
+      "ciencias"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-te-presento-robotic",
+    "titulo": "Te presento a RoboTIC",
+    "descripcion": "Situación de aprendizaje desenchufada para resolver problemas cotidianos mediante pensamiento computacional y crear cooperativamente un cuento digital.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Primaria/Te_presento_a_RoboTIC.VF/index.html",
+    "coleccion": "Situaciones de aprendizaje",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 6,
+    "edadMax": 8,
+    "hardware": [
+      "sin-dispositivo"
+    ],
+    "tags": [
+      "pensamiento computacional",
+      "programación desenchufada",
+      "algoritmos",
+      "cuento digital",
+      "emociones"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-galaxia-desafio",
+    "titulo": "Galaxia Desafío",
+    "descripcion": "Situación de aprendizaje para Infantil que desarrolla pensamiento computacional mediante una aventura espacial, CodyFeet, secuencias y robots de suelo.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Galaxia_desafio/index.html",
+    "coleccion": "Código Escuela 4.0",
+    "etapas": [
+      "infantil"
+    ],
+    "edadMin": 4,
+    "edadMax": 5,
+    "hardware": [
+      "sin-dispositivo",
+      "otros"
+    ],
+    "tags": [
+      "CodyFeet",
+      "robot de suelo",
+      "pensamiento computacional",
+      "secuencias",
+      "espacio"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-historia-violeta",
+    "titulo": "Una historia violeta",
+    "descripcion": "Situación de aprendizaje de Infantil sobre igualdad y mujeres relevantes mediante secuencias lógicas, programación gráfica y actividades con robots de suelo.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Una_historia_violeta/index.html",
+    "coleccion": "Código Escuela 4.0",
+    "etapas": [
+      "infantil"
+    ],
+    "edadMin": 5,
+    "edadMax": 5,
+    "hardware": [
+      "otros"
+    ],
+    "tags": [
+      "robot de suelo",
+      "programación gráfica",
+      "secuencias",
+      "igualdad",
+      "mujeres STEM"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-codigo-ada",
+    "titulo": "Descifrando el código con Ada",
+    "descripcion": "Situación de aprendizaje sobre Ada Lovelace que trabaja descomposición, patrones, abstracción, algoritmos y creación de un proyecto con Scratch.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Descifrando_codigo_Ada_2_ciclo/index.html",
+    "coleccion": "Código Escuela 4.0",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 8,
+    "edadMax": 10,
+    "hardware": [
+      "scratch"
+    ],
+    "tags": [
+      "Ada Lovelace",
+      "Scratch",
+      "algoritmos",
+      "abstracción",
+      "pensamiento computacional"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY-SA 4.0"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-nos-vamos-espacio",
+    "titulo": "¿Nos vamos al espacio?",
+    "descripcion": "Situación de aprendizaje de 4.º de Primaria con misiones sobre el universo, construcción y programación de un satélite y aplicación del pensamiento computacional.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Nos_vamos_al_espacio/index.html",
+    "coleccion": "Código Escuela 4.0",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 9,
+    "edadMax": 10,
+    "hardware": [
+      "scratch",
+      "otros"
+    ],
+    "tags": [
+      "programación",
+      "robótica",
+      "satélites",
+      "espacio",
+      "Scratch"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY 4.0"
+  },
+  {
+    "fuenteId": "intef-sda",
+    "fuente": "Recursos educativos INTEF",
+    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
+    "paginaColeccion": "https://intef.es/recursos-educativos/",
+    "idiomas": [
+      "es"
+    ],
+    "revisado": true,
+    "id": "intef-fisica-scratch",
+    "titulo": "Explorando la física con Scratch",
+    "descripcion": "Situación de aprendizaje para 5.º y 6.º de Primaria que utiliza Scratch para investigar masa, volumen, densidad y otros conceptos de física.",
+    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Explorando_fisica_con_Scratch/index.html",
+    "coleccion": "Código Escuela 4.0",
+    "etapas": [
+      "primaria"
+    ],
+    "edadMin": 10,
+    "edadMax": 12,
+    "hardware": [
+      "scratch"
+    ],
+    "tags": [
+      "Scratch",
+      "física",
+      "densidad",
+      "programación por bloques",
+      "pensamiento computacional"
+    ],
+    "tipo": "situacion-aprendizaje",
+    "licencia": "CC BY 4.0"
+  },
+  {
     "id": "codigo-escuela40-clm-dcf343e67daa",
     "titulo": "AVENTURA EN EL BOSQUE BRILLANTE",
     "descripcion": "Vamos a realizar tres actividaes desconectadas relacionadas con el reciclaje y la forma de realizarlo utilizando correctamente los contenedores de colores. Como hilo conductor utilizamos un cuento en el que se produce una situación accidental por culpa de la cantidad de basura que hay en el bosque.",
@@ -7913,815 +8723,5 @@
     "tipo": "recurso-educativo",
     "licencia": "Consultar las condiciones en el recurso original",
     "revisado": true
-  },
-  {
-    "id": "cedec-dale-corriente",
-    "titulo": "Dale corriente",
-    "descripcion": "Situación de aprendizaje sobre energía eléctrica, simulación de circuitos con Tinkercad, programación con Scratch y construcción de una maqueta funcional.",
-    "fuenteId": "cedec",
-    "fuente": "CEDEC",
-    "entidad": "CEDEC-INTEF",
-    "url": "https://descargas.intef.es/cedec/proyectoedia/tecnologia/contenidos/dale-corriente_web/index.html",
-    "paginaColeccion": "https://cedec.intef.es/recursos/",
-    "etapas": [
-      "secundaria"
-    ],
-    "edadMin": 12,
-    "edadMax": 14,
-    "hardware": [
-      "scratch",
-      "otros"
-    ],
-    "idiomas": [
-      "es"
-    ],
-    "tags": [
-      "electricidad",
-      "circuitos",
-      "Tinkercad",
-      "Scratch",
-      "proyecto tecnológico"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0",
-    "revisado": true
-  },
-  {
-    "id": "cedec-operacion-digitalizacion",
-    "titulo": "Operación 1. Digitalización",
-    "descripcion": "REA de Formación Profesional sobre digitalización, tecnologías habilitadoras e Internet de las cosas mediante un reto de divulgación tecnológica.",
-    "fuenteId": "cedec",
-    "fuente": "CEDEC",
-    "entidad": "CEDEC-INTEF",
-    "url": "https://descargas.intef.es/cedec/proyectoedia/FP/digitalizacion/contenidos/operacion_digitalizacion/index.html",
-    "paginaColeccion": "https://cedec.intef.es/recursos/",
-    "etapas": [
-      "fp"
-    ],
-    "edadMin": 16,
-    "edadMax": 21,
-    "hardware": [
-      "otros"
-    ],
-    "idiomas": [
-      "es"
-    ],
-    "tags": [
-      "digitalización",
-      "Internet de las cosas",
-      "IoT",
-      "tecnologías habilitadoras"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0",
-    "revisado": true
-  },
-  {
-    "id": "cedec-operacion-inteligencia-artificial",
-    "titulo": "Operación 4. Inteligencia Artificial",
-    "descripcion": "REA de Formación Profesional para identificar aplicaciones de inteligencia artificial y diseñar soluciones basadas en datos de forma crítica y ética.",
-    "fuenteId": "cedec",
-    "fuente": "CEDEC",
-    "entidad": "CEDEC-INTEF",
-    "url": "https://descargas.intef.es/cedec/proyectoedia/FP/digitalizacion/contenidos/operacion_ia/index.html",
-    "paginaColeccion": "https://cedec.intef.es/recursos/",
-    "etapas": [
-      "fp"
-    ],
-    "edadMin": 16,
-    "edadMax": 21,
-    "hardware": [
-      "otros"
-    ],
-    "idiomas": [
-      "es"
-    ],
-    "tags": [
-      "inteligencia artificial",
-      "datos",
-      "ética digital"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0",
-    "revisado": true
-  },
-  {
-    "id": "cedec-variabilidad-software",
-    "titulo": "Variabilidad software y pensamiento computacional",
-    "descripcion": "REA para trabajar abstracción, modelización de opciones y metaprogramación con Snap! mediante la creación de un laberinto configurable.",
-    "fuenteId": "cedec",
-    "fuente": "CEDEC",
-    "entidad": "CEDEC-INTEF",
-    "url": "https://diversolab.us.es/rea-variabilidad/",
-    "paginaColeccion": "https://cedec.intef.es/un-rea-para-trabajar-una-nueva-dimension-del-pensamiento-computacional-la-variabilidad/",
-    "etapas": [
-      "secundaria",
-      "bachillerato",
-      "fp"
-    ],
-    "edadMin": 12,
-    "edadMax": 21,
-    "hardware": [
-      "otros"
-    ],
-    "idiomas": [
-      "es"
-    ],
-    "tags": [
-      "pensamiento computacional",
-      "programación",
-      "Snap!",
-      "variabilidad software"
-    ],
-    "tipo": "recurso-educativo",
-    "licencia": "CC BY-SA 4.0",
-    "revisado": true
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-smart-city",
-    "titulo": "ODS 11: Programando una smart city",
-    "descripcion": "Proyecto colaborativo para construir una maqueta de ciudad inteligente utilizando micro:bit, Tinkercad, impresión 3D, corte láser, sensores e Internet de las cosas.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-181-ods-11-programando-una-smart-city_186910/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "bachillerato"
-    ],
-    "edadMin": 16,
-    "edadMax": 18,
-    "hardware": [
-      "microbit",
-      "otros"
-    ],
-    "tags": [
-      "micro:bit",
-      "Tinkercad",
-      "impresión 3D",
-      "sensores",
-      "IoT",
-      "ciudad inteligente"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-robots-emociones",
-    "titulo": "¿Robots y emociones?",
-    "descripcion": "Proyecto interdisciplinar de iniciación a la robótica en el que el alumnado construye y programa robots para conocer y expresar mejor sus emociones.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-180-robots-y-emociones_186909/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 6,
-    "edadMax": 12,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "robótica educativa",
-      "educación emocional",
-      "programación",
-      "proyecto interdisciplinar"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-velocidad-maqueen",
-    "titulo": "Explorando el MRU: ¿Cuál es la velocidad del robot Maqueen?",
-    "descripcion": "Situación de aprendizaje para estudiar el movimiento rectilíneo uniforme mediante programación y experimentación con un robot Maqueen.",
-    "url": "https://www.libreria.educacion.gob.es/libro/situaciones-de-aprendizaje-no-3-explorando-el-mru-cual-es-la-velocidad-del-robot-maqueen_186557/",
-    "coleccion": "Situaciones de aprendizaje",
-    "etapas": [
-      "secundaria"
-    ],
-    "edadMin": 12,
-    "edadMax": 16,
-    "hardware": [
-      "microbit",
-      "otros"
-    ],
-    "tags": [
-      "Maqueen",
-      "micro:bit",
-      "movimiento rectilíneo uniforme",
-      "física",
-      "STEAM"
-    ],
-    "tipo": "situacion-aprendizaje"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-ros-and-roll",
-    "titulo": "ROS and Roll",
-    "descripcion": "Introducción a la robótica avanzada mediante Python, ROS, la plataforma de simulación The Construct y el robot virtual TurtleBot 2.",
-    "url": "https://www.libreria.educacion.gob.es/libro/situaciones-de-aprendizaje-no-10-ros-and-roll_186575/",
-    "coleccion": "Situaciones de aprendizaje",
-    "etapas": [
-      "bachillerato"
-    ],
-    "edadMin": 16,
-    "edadMax": 18,
-    "hardware": [
-      "sin-dispositivo",
-      "otros"
-    ],
-    "tags": [
-      "ROS",
-      "Python",
-      "TurtleBot",
-      "simulación",
-      "robótica avanzada"
-    ],
-    "tipo": "situacion-aprendizaje"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-arduino",
-    "titulo": "Arduino: tecnología y creatividad en tus manos",
-    "descripcion": "Material del Observatorio de Tecnología Educativa sobre Arduino, programación, electrónica y creación de proyectos tecnológicos y robots.",
-    "url": "https://www.libreria.educacion.gob.es/libro/observatorio-de-tecnologia-educativa-no-95-arduino-tecnologia-y-creatividad-en-tus-manos_183987/",
-    "coleccion": "Observatorio de Tecnología Educativa",
-    "etapas": [
-      "secundaria",
-      "bachillerato"
-    ],
-    "edadMin": 12,
-    "edadMax": 18,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "Arduino",
-      "electrónica",
-      "programación",
-      "sensores",
-      "robótica"
-    ],
-    "tipo": "guia-docente"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-grupo-rock",
-    "titulo": "El mejor grupo de rock: Robótica y DUA en Primaria",
-    "descripcion": "Experiencia para crear instrumentos musicales con Scratch, Makey Makey y materiales reciclados aplicando los principios del Diseño Universal para el Aprendizaje.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-102-el-mejor-grupo-de-rock-robotica-y-dua-en-primaria_181639/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 11,
-    "edadMax": 12,
-    "hardware": [
-      "scratch",
-      "makeymakey"
-    ],
-    "tags": [
-      "Scratch",
-      "Makey Makey",
-      "música",
-      "electricidad",
-      "DUA"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-mente-manos",
-    "titulo": "De la mente a nuestras manos: Más allá de la programación en Educación Infantil",
-    "descripcion": "Proyecto STEAM de iniciación a la programación y la robótica con robots de suelo, diseño e impresión 3D para alumnado de Infantil.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-37-de-la-mente-a-nuestras-manos-mas-alla-de-la-programacion-en-educacion-infantil_170661/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "infantil"
-    ],
-    "edadMin": 5,
-    "edadMax": 6,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "robot de suelo",
-      "impresión 3D",
-      "programación",
-      "STEAM",
-      "Educación Infantil"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-primer-robot",
-    "titulo": "Diseña tu primer robot",
-    "descripcion": "Proyecto para 5.º de Primaria centrado en el diseño de un robot, la programación de placas microcontroladoras y la resolución de retos.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-149-disena-tu-primer-robot-2024_184618/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 10,
-    "edadMax": 11,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "placas microcontroladoras",
-      "diseño de robots",
-      "programación",
-      "Matemáticas",
-      "Educación Artística"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-mensaje-sostenible",
-    "titulo": "Programa un mensaje sostenible",
-    "descripcion": "Propuesta inclusiva para el tercer ciclo de Primaria que trabaja los Objetivos de Desarrollo Sostenible y la competencia digital mediante Scratch.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-148-programa-un-mensaje-sostenible-2024-compartiendo-ideas-para-un-mundo-mejor_184615/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 10,
-    "edadMax": 12,
-    "hardware": [
-      "scratch",
-      "sin-dispositivo"
-    ],
-    "tags": [
-      "Scratch",
-      "ODS",
-      "sostenibilidad",
-      "inclusión",
-      "competencia digital"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-sentidos-artificiales",
-    "titulo": "Los sentidos artificiales: Una experiencia inspirada en el DUA",
-    "descripcion": "Proyecto para 1.º y 2.º de ESO en el que el alumnado estudia los sensores y diseña un sistema robótico utilizando una placa micro:bit.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-143-los-sentidos-artificiales-una-experiencia-inspirada-en-el-dua_184607/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "secundaria"
-    ],
-    "edadMin": 12,
-    "edadMax": 14,
-    "hardware": [
-      "microbit",
-      "otros"
-    ],
-    "tags": [
-      "micro:bit",
-      "sensores",
-      "sistema robótico",
-      "DUA",
-      "aprendizaje basado en retos"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-storytelling-robots",
-    "titulo": "Storytelling Robots: Creatividad, robótica y aprendizaje-servicio en Inglés",
-    "descripcion": "Experiencia de Primaria que combina robótica, creación audiovisual, lengua inglesa, trabajo colaborativo y aprendizaje-servicio.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-80-storytelling-robots-creatividad-robotica-y-aprendizaje-servicio-en-clase-de-ingles_175158/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 6,
-    "edadMax": 12,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "robótica educativa",
-      "Inglés",
-      "storytelling",
-      "aprendizaje-servicio",
-      "creación audiovisual"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-robotretos",
-    "titulo": "RobotRetos: Aprendiendo Matemáticas a través de la Robótica",
-    "descripcion": "Buena práctica para 5.º y 6.º de Primaria que utiliza retos de robótica, gamificación y resolución de problemas para aprender Matemáticas.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-52-robotretos-aprendiendo-matematicas-a-traves-de-la-robotica-en-ed-primaria_173506/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 10,
-    "edadMax": 12,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "robótica educativa",
-      "Matemáticas",
-      "gamificación",
-      "retos",
-      "resolución de problemas"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "libreria-educacion",
-    "fuente": "Librería de Educación",
-    "entidad": "Ministerio de Educación, Formación Profesional y Deportes",
-    "paginaColeccion": "https://www.libreria.educacion.gob.es/materia/robotica-1/",
-    "idiomas": [
-      "es"
-    ],
-    "licencia": "Consultar las condiciones de reutilización en la ficha oficial",
-    "revisado": true,
-    "id": "libreria-educacion-asi-de-facil",
-    "titulo": "Así de fácil: Tutoriales de Robótica, Experimentos Mágicos y Televisión",
-    "descripcion": "Proyecto de Primaria en el que el alumnado crea videotutoriales sobre programación, robótica y experimentos utilizando mBot, MIO y Makey Makey.",
-    "url": "https://www.libreria.educacion.gob.es/libro/experiencias-educativas-inspiradoras-no-29-asi-de-facil-tutoriales-de-robotica-experimentos-magicos-y-television_180264/",
-    "coleccion": "Experiencias Educativas Inspiradoras",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 6,
-    "edadMax": 12,
-    "hardware": [
-      "mbot",
-      "makeymakey",
-      "otros"
-    ],
-    "tags": [
-      "mBot",
-      "MIO",
-      "Makey Makey",
-      "videotutoriales",
-      "pensamiento computacional"
-    ],
-    "tipo": "experiencia-educativa"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-robotica-micro-maqueen",
-    "titulo": "Robótica con micro:Maqueen",
-    "descripcion": "Material formativo de robótica educativa con micro:bit y el robot micro:Maqueen. Incluye retos de control remoto, baile, detección de obstáculos, luces y seguimiento de líneas.",
-    "url": "https://formacion.intef.es/aulaenabierto/mod/book/tool/print/index.php?id=5123",
-    "coleccion": "Aula en Abierto",
-    "etapas": [
-      "primaria",
-      "secundaria"
-    ],
-    "edadMin": 8,
-    "edadMax": 16,
-    "hardware": [
-      "microbit",
-      "otros"
-    ],
-    "tags": [
-      "micro:bit",
-      "micro:Maqueen",
-      "MakeCode",
-      "Python",
-      "sensores",
-      "siguelíneas"
-    ],
-    "tipo": "guia-docente",
-    "licencia": "Consultar las condiciones en el recurso oficial"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-aprendiendo-con-robots",
-    "titulo": "Aprendiendo con robots: Cómo funcionan tus sentidos y los de las máquinas",
-    "descripcion": "Situación de aprendizaje que relaciona los sentidos humanos con sensores y sistemas robóticos mediante retos de programación y robótica.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Aprendiendo_con_robots/",
-    "coleccion": "Código Escuela 4.0",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 10,
-    "edadMax": 12,
-    "hardware": [
-      "scratch",
-      "otros"
-    ],
-    "tags": [
-      "robótica",
-      "sensores",
-      "sentidos",
-      "programación por bloques",
-      "ciencias"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-te-presento-robotic",
-    "titulo": "Te presento a RoboTIC",
-    "descripcion": "Situación de aprendizaje desenchufada para resolver problemas cotidianos mediante pensamiento computacional y crear cooperativamente un cuento digital.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Primaria/Te_presento_a_RoboTIC.VF/index.html",
-    "coleccion": "Situaciones de aprendizaje",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 6,
-    "edadMax": 8,
-    "hardware": [
-      "sin-dispositivo"
-    ],
-    "tags": [
-      "pensamiento computacional",
-      "programación desenchufada",
-      "algoritmos",
-      "cuento digital",
-      "emociones"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-galaxia-desafio",
-    "titulo": "Galaxia Desafío",
-    "descripcion": "Situación de aprendizaje para Infantil que desarrolla pensamiento computacional mediante una aventura espacial, CodyFeet, secuencias y robots de suelo.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Galaxia_desafio/index.html",
-    "coleccion": "Código Escuela 4.0",
-    "etapas": [
-      "infantil"
-    ],
-    "edadMin": 4,
-    "edadMax": 5,
-    "hardware": [
-      "sin-dispositivo",
-      "otros"
-    ],
-    "tags": [
-      "CodyFeet",
-      "robot de suelo",
-      "pensamiento computacional",
-      "secuencias",
-      "espacio"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-historia-violeta",
-    "titulo": "Una historia violeta",
-    "descripcion": "Situación de aprendizaje de Infantil sobre igualdad y mujeres relevantes mediante secuencias lógicas, programación gráfica y actividades con robots de suelo.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Una_historia_violeta/index.html",
-    "coleccion": "Código Escuela 4.0",
-    "etapas": [
-      "infantil"
-    ],
-    "edadMin": 5,
-    "edadMax": 5,
-    "hardware": [
-      "otros"
-    ],
-    "tags": [
-      "robot de suelo",
-      "programación gráfica",
-      "secuencias",
-      "igualdad",
-      "mujeres STEM"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-codigo-ada",
-    "titulo": "Descifrando el código con Ada",
-    "descripcion": "Situación de aprendizaje sobre Ada Lovelace que trabaja descomposición, patrones, abstracción, algoritmos y creación de un proyecto con Scratch.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Descifrando_codigo_Ada_2_ciclo/index.html",
-    "coleccion": "Código Escuela 4.0",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 8,
-    "edadMax": 10,
-    "hardware": [
-      "scratch"
-    ],
-    "tags": [
-      "Ada Lovelace",
-      "Scratch",
-      "algoritmos",
-      "abstracción",
-      "pensamiento computacional"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY-SA 4.0"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-nos-vamos-espacio",
-    "titulo": "¿Nos vamos al espacio?",
-    "descripcion": "Situación de aprendizaje de 4.º de Primaria con misiones sobre el universo, construcción y programación de un satélite y aplicación del pensamiento computacional.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Nos_vamos_al_espacio/index.html",
-    "coleccion": "Código Escuela 4.0",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 9,
-    "edadMax": 10,
-    "hardware": [
-      "scratch",
-      "otros"
-    ],
-    "tags": [
-      "programación",
-      "robótica",
-      "satélites",
-      "espacio",
-      "Scratch"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY 4.0"
-  },
-  {
-    "fuenteId": "intef-sda",
-    "fuente": "Recursos educativos INTEF",
-    "entidad": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado",
-    "paginaColeccion": "https://intef.es/recursos-educativos/",
-    "idiomas": [
-      "es"
-    ],
-    "revisado": true,
-    "id": "intef-fisica-scratch",
-    "titulo": "Explorando la física con Scratch",
-    "descripcion": "Situación de aprendizaje para 5.º y 6.º de Primaria que utiliza Scratch para investigar masa, volumen, densidad y otros conceptos de física.",
-    "url": "https://descargas.intef.es/recursos_educativos/ODES_SGOA/Codigo_Escuela/Explorando_fisica_con_Scratch/index.html",
-    "coleccion": "Código Escuela 4.0",
-    "etapas": [
-      "primaria"
-    ],
-    "edadMin": 10,
-    "edadMax": 12,
-    "hardware": [
-      "scratch"
-    ],
-    "tags": [
-      "Scratch",
-      "física",
-      "densidad",
-      "programación por bloques",
-      "pensamiento computacional"
-    ],
-    "tipo": "situacion-aprendizaje",
-    "licencia": "CC BY 4.0"
   }
 ]
